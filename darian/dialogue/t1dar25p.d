@@ -1,6 +1,6 @@
 BEGIN t1dar25p
 
-IF ~Global("T1DarJoined","LOCALS",1) OR(2) Global("T1DarRomanceActive","GLOBAL",3) Global("T1DarRomanceActive","GLOBAL",0)~ Kick
+IF ~Global("T1DarJoined","LOCALS",1) !Global("T1DarRomanceActive","GLOBAL",2)~ Kick
   SAY @0
   ++ @1 DO ~JoinParty()~ EXIT
   ++ @2 GOTO PocketPlane
@@ -34,7 +34,7 @@ IF ~~ FarewellLove
   IF ~~ DO ~SetGlobal("T1DarJoined","LOCALS",0)~ EXIT
 END
 
-IF ~Global("T1DarJoined","LOCALS",0) !AreaCheck("AR4500")~ Return
+IF ~Global("T1DarJoined","LOCALS",0)~ Return
   SAY @11
   ++ @12 DO ~SetGlobal("T1DarJoined","LOCALS",1) JoinParty()~ EXIT
   ++ @13 DO ~EscapeArea()~ EXIT

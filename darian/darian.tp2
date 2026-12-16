@@ -3,7 +3,7 @@
 // --------------------------------------------
 BACKUP  ~weidu_external/darian/backup~
 SUPPORT ~https://github.com/Spellhold-Studios/Darian-NPC~
-VERSION ~v2.5~
+VERSION ~v2.6~
 
 README ~darian/translations/%LANGUAGE%/darian_readme.html~
        ~darian/darian_readme.html~

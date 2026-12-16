@@ -225,7 +225,7 @@
 @224  = ~If you're willing to learn from others now, I'll be happy to teach you all I know.~
 @225  = ~And to think I was just about to cast a charm spell to make you admit that.~
 @226  = ~I do admit I can learn from you, <CHARNAME>, but don't think I've dropped my guard around you - I know you're up to something.~
-@227  = ~Awww. You're so cute when you're embarassed.~
+@227  = ~Awww. You're so cute when you're embarrassed.~
 @228  = ~Now, now. It's perfectly okay to admit you have feelings.~
 @229  = ~Then why are you blushing?~
 @230  = ~Your voice says one thing, but your body says another.~
@@ -348,9 +348,9 @@
 @347  = ~If it'll get you off my back, I did stop a war, yes.~
 @348  = ~No one else is as infuriatingly difficult to understand as you are. Your actions speak well enough for you, but your motives make little sense.~
 @349  = ~Sigh... talking to you is like smashing my head into a stone wall. The squishy sound is starting to bore me, so the answer is yes: I did stop a war on the Sword Coast.~
-@350  = ~As much fun as talking to you can be, I think I'd better answer your original question before I embarass you again. The tales you've heard don't cover the half of it, but I did stop a war up north.~
+@350  = ~As much fun as talking to you can be, I think I'd better answer your original question before I embarrass you again. The tales you've heard don't cover the half of it, but I did stop a war up north.~
 @351  = ~Oh, by the light of Aerdrie Faeyna...~
-@352  = ~(Smirk) I think I'd better answer your original question before you get too embarassed to talk. I did stop a war on the Sword Coast.~
+@352  = ~(Smirk) I think I'd better answer your original question before you get too embarrassed to talk. I did stop a war on the Sword Coast.~
 @353  = ~So... how did you end up stopping a war?~
 @354  = ~A man named Sarevok wanted to start a war between Baldur's Gate and Amn. One that would elevate him to godhood by virtue of the slaughter.~
 @355  = ~That makes no sense... how could starting a war elevate him to godhood? Humans are a warlike race, and they certainly don't become gods frequently.~
@@ -420,7 +420,7 @@
 @419  = ~And I am glad as well. For the sake of everyone around me, I cannot give in.~
 @420  = ~To give in is unthinkable. It has cost me too much.~
 @421  = ~A most intriguing insight. Once again, you've given me much to think about.~
-@422  = ~Who is this "Imoen" you're trying to rescue? She must be very important you to to warrant such an effort to save.~
+@422  = ~Who is this "Imoen" you're trying to rescue? She must be very important to you to warrant such an effort to save.~
 @423  = ~Imoen's a very dear friend of mine, from Candlekeep.~
 @424  = ~I've known Imoen forever - she's practically my little sister.~
 @425  = ~She's a bit of a brat, but she's an old friend nevertheless.~
@@ -495,7 +495,7 @@
 @494  = ~You are not a monster, Darian. Your very remorse shows otherwise.~
 @495  = ~And now, you're not so sure. You can't keep punishing yourself for what you did.~
 @496  = ~But how do you define a monster, <CHARNAME>? I murdered five innocent people just to protect the existence of a people they could not have known were there!~
-@497  = ~Darian, you did what you thought you had to to. There is nothing wrong with that.~
+@497  = ~Darian, you did what you thought you had to. There is nothing wrong with that.~
 @498  = ~If you were so disgusted with your actions, why did you stay amongst the Talons?~
 @499  = ~Darian, I know you. You can't keep punishing yourself like this.~
 @500  = ~But I vowed to protect my people! And...~
@@ -548,7 +548,7 @@
 @547  = ~My father is named Aalanris, and he was a scout for many decades - one of the best marksmen in Myrrhavin. He retired to raise the family, though. He is a proud and disciplined man, and made sure to instill those virtues in me. I always looked up to him as the person I wanted to become, and he was very proud of me when I was offered the chance to become a Talon.~
 @548  = ~Were you close to anyone else?~
 @549  = ~Thank you for sharing that with me.~
-@550  = ~Yes, my little sister, Lindor. The name means "songbird" in elven, and it fits her pefectly. She's mischievous, but always manages to charm her way out of all the trouble she gets into. I always looked after her, though, and she developed a gift for magic. She had just started training under one of the Val'Istari - the Archmages - when I departed Myrrhavin on my assignment.~
+@550  = ~Yes, my little sister, Lindor. The name means "songbird" in elven, and it fits her perfectly. She's mischievous, but always manages to charm her way out of all the trouble she gets into. I always looked after her, though, and she developed a gift for magic. She had just started training under one of the Val'Istari - the Archmages - when I departed Myrrhavin on my assignment.~
 @551  = ~Would you mind telling me more about your father?~
 @552  = ~Thank you very much for sharing that.~
 @553  = ~It would seem so.~
@@ -615,7 +615,7 @@
 @614  = ~You're and elf and you've got wings. Do I need any other reasons?~
 @615  = ~You know perfectly well why, and I'd wager you're just as interested, even if you are better at hiding it.~
 @616  = ~You're the only decent-looking man in the party. Who else am I going to hit on?~
-@617  = ~You're really quite adorable when I embarass you.~
+@617  = ~You're really quite adorable when I embarrass you.~
 @618  = ~Oh, for the love of Aerdrie Faeyna...~
 @619  = ~I do now. And that is why I'm no longer keeping a report on you.~
 @620  = ~Thank you for your trust.~
@@ -623,7 +623,7 @@
 @622  = ~Don't thank me. You earned my trust, and it was wrong of me to not grant it.~
 @623  = ~<CHARNAME>, have you given any thought to what you will do, where you will go, after you resolve this... mess you've found yourself in?~
 @624  = ~I intend to keep adventuring. I've come to enjoy the danger and the excitement of the road.~
-@625  = ~I was hoping to settle down somehwere and find some peace, personally.~
+@625  = ~I was hoping to settle down somewhere and find some peace, personally.~
 @626  = ~I don't know, really. I've grown fond of the open road.~
 @627  = ~I haven't given it much thought. Been too busy with the day-to-day struggle to survive.~
 @628  = ~But don't you feel the need to find a home, a safe place where you can settle down and be happy?~
@@ -632,7 +632,7 @@
 @631  = ~I suppose I do, actually. As much fun as adventuring is, I do grow weary of a life on the road.~
 @632  = ~Then we have more in common than I had thought. I also hope to settle down someday, after I retire from my service as a Talon.~
 @633  = ~That surprises me. I always had the impression you were happiest on a mission, fighting evil.~
-@634  = ~I'd be hapy to join you when that happens, if you would allow.~
+@634  = ~I'd be happy to join you when that happens, if you would allow.~
 @635  = ~I know the feeling. I just wish my circumstances made the possibility of settling down be a near-future possibility, rather than a distant one.~
 @636  = ~Heh. I can certainly understand that sentiment. Hmmm... would you settle down, though, given the chance?~
 @637  = ~I don't think so. I've grown fond of the road and the thrill of adventure.~
@@ -708,7 +708,7 @@
 @707  = ~That's abnormal behavior, to say the least. What brought this on?~
 @708  = ~Who are you, and what have you done with Darian?~
 @709  = ~Darian, lay off the potions. They're clearly not good for you.~
-@710  = ~This has got to be the most inept doppleganger I have ever seen.~
+@710  = ~This has got to be the most inept doppelganger I have ever seen.~
 @711  = ~I don't think I've ever seen you look so happy, Darian.~
 @712  = ~Ah... I'm deeply sorry for giving in to impulse like that. It simply feels wonderful to be back in the open air again after so long in the Underdark. I thought I would lose control if I was in there much longer.~
 @713  = ~You're not the only one feeling a little impulsive today. (Kiss Darian)~
@@ -752,7 +752,7 @@
 @751  = ~"Adventurer"?~
 @752  = ~"Heroine"?~
 @753  = ~"Godchild"?~
-@754  = ~Corect. A literal translation would be 'People of the Sky' - it is the name we use for ourselves. (He points at you): Edainme.~
+@754  = ~Correct. A literal translation would be 'People of the Sky' - it is the name we use for ourselves. (He points at you): Edainme.~
 @755  = ~Yes. (This continues for some time, as Darian teaches you the elven words for the forest and much within it, time itself seemingly stopped as you sit together. Eventually, he lifts his gaze upwards to the tranquil, clear night sky) Tirion.~
 @756  = ~Are you referring to the night itself?~
 @757  = ~The heavens?~
@@ -769,7 +769,7 @@
 @768  = ~Kinda cheesy, but I appreciate the thought.~
 @769  = ~I'm worried, analkimalqua amin. I'm worried about you. We've purged the Realms of Bodhi, but Irenicus and your soul are still in question. A threat to myself, I can handle, but a threat to you... I would give anything, even my own life, to spare you from what has happened and what I fear is going to happen.~
 @770  = ~I'm worried, too, Darian. What brought this on?~
-@771  = ~For better or worse, things are switfly coming to an end.~
+@771  = ~For better or worse, things are swiftly coming to an end.~
 @772  = ~I'm confident in our ability to defeat Irenicus. We have no choice but to destroy him, so we shall.~
 @773  = ~Irenicus and his plans must be stopped, Darian - you know this.~
 @774  = ~Indeed they are, and all too swiftly. But... I do not want to see you be hurt any further by that, that uuvanimo!~
@@ -851,7 +851,7 @@
 @850  = ~Light blue, I think.~
 @851  = ~I actually am fond of woodcarving of sorts in my spare time. It's an easy hobby to maintain while alone in the wild.~
 @852  = ~Poetry is beautiful, but nothing worth memorizing. I tend to have more practical things to spend my time on.~
-@853  = ~On occassion. And no, not in your presence.~
+@853  = ~On occasion. And no, not in your presence.~
 @854  = ~No, the Menel'Quessir do not believe in imprisoning animals. However, many succeeding generations of sparrows nested in the eaves of my home, and I was fond of them.~
 @855  = ~I refuse to answer on the grounds you may kill me no matter how I answer.~
 @856  = ~Around a hundred and twenty one years of age. For a human, that is perhaps equivalent to being eighteen.~
@@ -863,7 +863,7 @@
 @862  = ~(Try to take Darian's hand)~
 @863  = ~(Approach Darian more closely)~
 @864  = ~(Darian's eyes flicker in your direction. He's aware of your attention)~
-@865  = ~(Grin mischieviously at him)~
+@865  = ~(Grin mischievously at him)~
 @866  = ~(Blush at his attention)~
 @867  = ~(Make an easygoing smile)~
 @868  = ~(Pause for a moment, then reluctantly smile)~
@@ -1063,18 +1063,18 @@
 @1062 = ~Corellon Lotharian is a god of both magic and war, though he sat idly by as the Menel'Quessir were destroyed, despite his supposed patronage. Henceforth, we revere Aerdrie Faeyna alone as our savior.~
 @1063 = ~Angharradh is a composite goddess-she is the Queen of Arvandor, but she is three separate deities as well-Aerdrie Faeyna, Hanali Celanil, and Sehanine Moonbow. Angharradh seldom acts as a single goddess.~
 @1064 = ~Could you tell me more about her?~
-@1065 = ~The Menel'Quessir do worship Angharradh, in a way, for Aerdrie Faeyna is a part of her. But we do not worship Angarradh as a unified whole, for her other aspects have left their rifts between themselves and the Menel'Quessir.~
+@1065 = ~The Menel'Quessir do worship Angharradh, in a way, for Aerdrie Faeyna is a part of her. But we do not worship Angharradh as a unified whole, for her other aspects have left their rifts between themselves and the Menel'Quessir.~
 @1066 = ~Erevan Illesere is the most unpredictable of the Seldarine-he is the patron of thieves, revelers, mischief-makers, and their ilk. As you might expect, the Menel'Quessir accord him little reverence.~
-@1067 = ~Unpredictable and dangerous though he may be, Erevan Illesere remains fiercly devoted to the other elven races, and always returns when he is needed, save for the fall of the Menel'Quessir.~
+@1067 = ~Unpredictable and dangerous though he may be, Erevan Illesere remains fiercely devoted to the other elven races, and always returns when he is needed, save for the fall of the Menel'Quessir.~
 @1068 = ~Hanali Celanil is the goddess of beauty, love, and joy. She is vain, flirtatious, and short-sighted, was responsible for driving Fenmarel Mestarine away from the Seldarine, and seldom knows when it is best not to interfere.~
 @1069 = ~As you might have guessed from what I said, I have no reverence for the Heart of Gold. She is a meddler by nature, always attempting to foster love in elven hearts, even when such is not a wise course of action.~
 @1070 = ~Labelas Enoreth is the god of time and history. He is a calm and patient deity, and his clergy tend to be philosophers, scholars, and teachers, passing knowledge on to the next generation.~
 @1071 = ~The Menel'Quessir no longer particularly revere the Lord of the Continuum, but we heed his lessons well. In truth, if there is any other member of the Seldarine we worship, it would be Labelas Enoreth.~
 @1072 = ~Rillifane Rallathil is perhaps the most serious-minded of the Seldarine, being the deity concerned first and foremost with nature in its entirety, not merely an aspect like the other Seldarine.~
-@1073 = ~The Leaflord is said to be one of the oldest of the Seldarine-perhaps older even than Labelas Enoreth. He is mainly served by druids, which are virtually interchangable with clerics in most clergies.~
+@1073 = ~The Leaflord is said to be one of the oldest of the Seldarine-perhaps older even than Labelas Enoreth. He is mainly served by druids, which are virtually interchangeable with clerics in most clergies.~
 @1074 = ~The Lady of Dreams is the most powerful goddess in the Seldarine, said to have had an important role in creating the elves. She is the goddess of illusions, the stars, and death.~
 @1075 = ~Sehanine Moonbow is a truly enigmatic goddess-she is powerful and loyal to the other elven races, especially the moon elves, but little definite is known, even by her equally secretive clergy.~
-@1076 = ~Solonor Thalandira is the god of hunting, archery, and survival in the wilderness. He is revered primarily by scouts and those whom you would rangers, but has relatively little worship by other elves.~
+@1076 = ~Solonor Thalandira is the god of hunting, archery, and survival in the wilderness. He is revered primarily by scouts and those whom you would call rangers, but has relatively little worship by other elves.~
 @1077 = ~I know little of Solonor Thelandria, to be honest. He was never an important deity to the Menel'Quessir, and remains little more than another of the Seldarine in our culture.~
 @1078 = ~Light on details, but it seems a sound enough plan for now. I'm almost impressed.~
 @1079 = ~A secret passage to your dungeon is located on an upper level of the bastion? Human architecture is even stranger than I had thought.~

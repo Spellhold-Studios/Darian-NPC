@@ -1178,7 +1178,7 @@ IF ~Global("T1DarLovetalk","GLOBAL",30)~ T1DarLovetalk15
   ++ @150 DO ~IncrementGlobal("T1DarLovetalk","GLOBAL",1) RealSetGlobalTimer("T1DarRomanceTimer","GLOBAL",2500)~ + T1DarLT15ask
   ++ @555 DO ~IncrementGlobal("T1DarLovetalk","GLOBAL",1) RealSetGlobalTimer("T1DarRomanceTimer","GLOBAL",2500)~ + T1DarLT15ask
   ++ @62 DO ~IncrementGlobal("T1DarLovetalk","GLOBAL",1) RealSetGlobalTimer("T1DarRomanceTimer","GLOBAL",2500)~ + T1DarLT15ask
-  + ~!Global("T1DarRomanceActive","GLOBAL",2)~ + @556 DO ~RealSetGlobalTimer("T1DarRomanceTimer","GLOBAL",2500) SetGlobal("T1DarRomanceTimer","GLOBAL",5) IncrementGlobal("T1DarLovetalk","GLOBAL",1)~ + T1DarLT15bye
+  + ~!Global("T1DarRomanceActive","GLOBAL",2)~ + @556 DO ~RealSetGlobalTimer("T1DarRomanceTimer","GLOBAL",2500) SetGlobal("T1DarRomanceActive","GLOBAL",5) IncrementGlobal("T1DarLovetalk","GLOBAL",1)~ + T1DarLT15bye
   + ~Global("T1DarRomanceActive","GLOBAL",2)~ + @556 DO ~RealSetGlobalTimer("T1DarRomanceTimer","GLOBAL",2500) IncrementGlobal("T1DarLovetalk","GLOBAL",1)~ + T1DarLT15bye
 END
 

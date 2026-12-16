@@ -73,7 +73,7 @@ END
 IF ~~ T1DarDeadAerJoin
   SAY @36
   ++ @37DO~SetGlobal("T1DarJoined","LOCALS",1)JoinParty()~ EXIT
-  ++ @38DO~SetGlobal("T1Joined","LOCALS",1)JoinParty()~ EXIT
+  ++ @38DO~SetGlobal("T1DarJoined","LOCALS",1)JoinParty()~ EXIT
   ++ @39 + T1DarAerBye
 END
 

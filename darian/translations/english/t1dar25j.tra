@@ -40,7 +40,7 @@
 @39   = ~I know what I am, and I know who I am. I also know that the first question matters much less than the second.~
 @40   = ~We have, yes. Demons, dragons, and worse. I suspect that none of it compares to what lies ahead of you, though. Ahead of us, even.~
 @41   = ~It isn't like you to be so worried. Well, maybe it is, but you sound a lot less sure of yourself than usual.~
-@42   = ~Stop dancing and tell me what's really bothering you aleady!~
+@42   = ~Stop dancing and tell me what's really bothering you already!~
 @43   = ~What's the matter? Worried about your own place in what's ahead?~
 @44   = ~I'm not used to hearing fear in your voice.~
 @45   = ~No. I am, I mean. Damn it. Your race doesn't matter to me anymore. Your father does. The Slayer and what I heard of Sarevok were bad enough, but I fear they'll pale compared to what the near future holds.~
@@ -93,7 +93,7 @@
 @92   = ~(sigh) True. Forget I said anything.~
 @93   = ~I cannot lean on you all the time, <CHARNAME>. Forgive me, but there are some things I must learn to do myself.~
 @94   = ~I bow to your wisdom.~
-@95   = ~Aside from the, or a, apocalypse in progress? I'm... it's like how I felt before Suldanesselar. Helpless to protect you. A frightening, and unnerving, feeling.~
+@95   = ~Aside from the, or a, apocalypse in progress? I'm... it's like how I felt before Suldanessellar. Helpless to protect you. A frightening, and unnerving, feeling.~
 @96   = ~Is this a prelude to romantic starlit sex again?~
 @97   = ~Never change, Darian.~
 @98   = ~I've said it before and I'll say it again: don't worry so much about me. Or in general.~
@@ -113,7 +113,7 @@
 @112  = ~I have done nothing but uphold the honor of our people!~
 @113  = ~It was an avalanche from an unexpected quarter. A thunderbolt from a cloudless sky. A quarrel to the heart to know how far you've fallen, beyond redemption. The best and brightest of my children, fallen forever...~
 @114  = ~Stop this, father! There is no purity in pride, you taught me that! You taught me that doing the right thing far outweighs doing the correct thing!~
-@115  = ~I also taught you responsbility and duty! Look at that deformed whore you call 'animalkqua amin'! You betrayed everything our family, our entire race stands for! And for what?! Honeyed words and warm flesh! Is THAT your justice now?!~
+@115  = ~I also taught you responsibility and duty! Look at that deformed whore you call 'animalkqua amin'! You betrayed everything our family, our entire race stands for! And for what?! Honeyed words and warm flesh! Is THAT your justice now?!~
 @116  = ~Do you have any idea how long and hard I prayed for guidance and wisdom in this?! This... Aerdrie Faeyna can't want us to live like that... she can't...~
 @117  = ~You said it yourself, Darian! You did the right thing!~
 @118  = ~Enough! I won't let you of all people do this!~
@@ -125,7 +125,7 @@
 @124  = ~It is a time of war, Darian. No matter how hard we try, there have been casualties. There will be more.~
 @125  = ~I didn't expect this to bother you so much. Aren't you the one always talking about wars of survival and extermination?~
 @126  = ~I am not in the mood, <CHARNAME>. People called us heroes in Amn, even in Suldanessellar for a time. We killed a would-have-been god, then dispatched his shade in hell. But for all our power, all our might and skill and courage, Saradush died. And I don't think we could have done anything to save it.~
-@127  = ~I've talked about war for a very long tme. Always it has been spoken in terms of us and them, kill or be killed... total war. How proud I was, to speak of those same things. And how foolish.~
+@127  = ~I've talked about war for a very long time. Always it has been spoken in terms of us and them, kill or be killed... total war. How proud I was, to speak of those same things. And how foolish.~
 @128  = ~You didn't do this, Darian! Yaga-Shura did!~
 @129  = ~I never held it against you. You believed what you were taught, and learned better. This wasn't an easy way to learn, but now you know what war actually means.~
 @130  = ~Reality checks can be a bitch, can't they?~
@@ -146,7 +146,7 @@
 @145  = ~Calm down. Your rage isn't helping defend anyone right now.~
 @146  = ~We did our best. Sometimes that just isn't enough. No one will fault us for failing.~
 @147  = ~Even the greatest heroes have limits, Darian.~
-@148  = ~Oh, I know. The mighty Avariel warrior, who preaches of war for survival but his stomache turns at the sight and smell of real war. Hollow and hypocritical. I held up hell as a virtue and necessity.~
+@148  = ~Oh, I know. The mighty Avariel warrior, who preaches of war for survival but his stomach turns at the sight and smell of real war. Hollow and hypocritical. I held up hell as a virtue and necessity.~
 @149  = ~Save Amn, save Suldanessellar, fail to save one miserable city. All our muscle and skill and wit were for nothing. I've replayed the situation in my mind time and again, and I still don't see a way we could have saved Saradush.~
 @150  = ~The real world isn't like a heroic fantasy tale, Darian. This is the world we've got.~
 @151  = ~Don't blame yourself for this. Blame Yaga-Shura if anyone, or Bhaal for setting all this in motion.~
@@ -204,7 +204,7 @@
 @203  = ~Take your time, but we'll need to work things out when all this is over.~
 @204  = ~Take however long you need. I trust you.~
 @205  = ~If you really have such doubts... perhaps it would be for the best if we separated. Permanently.~
-@206  = ~Truth tends to hurt more than any lie, <CHARNAME>. The wraith was right to make me question myself. Stubborness is something I have been accused of more than once.~
+@206  = ~Truth tends to hurt more than any lie, <CHARNAME>. The wraith was right to make me question myself. Stubbornness is something I have been accused of more than once.~
 @207  = ~And what questions are you asking yourself?~
 @208  = ~You've dealt with your doubts before. Is this time really different?~
 @209  = ~I was certain. In the past tense. My father challenged that ill-founded certainty.~
@@ -358,7 +358,7 @@
 @357  = ~I *am* a ranger, you know. Should it, ah, become necessary, I know enough herbalism to prepare a contraceptive.~
 @358  = ~Understood.~
 @359  = ~To be honest... I'm far out of my depth, <CHARNAME>. I never dreamed of fighting the kinds of foes we now challenge, and my skills are scant comfort against such odds. I will not back down from my duty, but this is very much your story and your fight now.~
-@360  = ~Go home, probably. Take some time to think. This... I think I have seen more violence than I can stomache in recent days. I do not know if the Talon's path is one I wish to continue down. I will need time to think.~
+@360  = ~Go home, probably. Take some time to think. This... I think I have seen more violence than I can stomach in recent days. I do not know if the Talon's path is one I wish to continue down. I will need time to think.~
 @361  = ~What do you wish, <CHARNAME>?~
 @362  = ~We need to talk. About us.~
 @363  = ~I've been thinking about what you said. Darian, take your time away from me, but we can still work this out once we sort the current mess out.~

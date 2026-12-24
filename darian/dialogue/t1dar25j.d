@@ -21,15 +21,10 @@ CHAIN T1DAR25J darianvolo
  @3
 EXTERN SARVOLO 9
 
-INTERJECT_COPY_TRANS3 FINSOL01 27 T1DarSolFinal
-== T1DAR25J IF ~InParty("T1Dar") !StateCheck("T1Dar",CD_STATE_NOTVALID) Global("T1DarRomanceActive","GLOBAL",2)~ THEN ~~
-== T1DAR25J IF ~InParty("T1Dar") !StateCheck("T1Dar",CD_STATE_NOTVALID) !Global("T1DarRomanceActive","GLOBAL",2)~ THEN ~~
-END
-
 EXTEND_BOTTOM FINSOL01 27
-IF ~InParty("T1Dar") OR(3) Global("T1DarRomanceActive","GLOBAL",1) Global("T1DarRomanceActive","GLOBAL",0) Global("T1DarRomanceActive","GLOBAL",3) Global("T1DarFinSol","GLOBAL",0)~ DO ~SetGlobal("T1DarFinSol","GLOBAL",1)~ EXTERN T1DAR25J T1DarFinSol1
-IF ~InParty("T1Dar") Global("T1DarRomanceActive","GLOBAL",2) Global("T1DarPregnant","GLOBAL",0) Global("T1DarFinSol","GLOBAL",0)~ DO ~SetGlobal("T1DarFinSol","GLOBAL",1)~ EXTERN T1DAR25J T1DarFinSol2
-IF ~InParty("T1Dar") Global("T1DarRomanceActive","GLOBAL",2) Global("T1DarPregnant","GLOBAL",1) Global("T1DarFinSol","GLOBAL",0)~ DO ~SetGlobal("T1DarFinSol","GLOBAL",1)~ EXTERN T1DAR25J T1DarFinSol3
+IF ~InParty("T1Dar") !StateCheck("T1Dar",CD_STATE_NOTVALID) !Global("T1DarRomanceActive","GLOBAL",2) Global("T1DarFinSol","GLOBAL",0)~ DO ~SetGlobal("T1DarFinSol","GLOBAL",1)~ EXTERN T1DAR25J T1DarFinSol1
+IF ~InParty("T1Dar") !StateCheck("T1Dar",CD_STATE_NOTVALID) Global("T1DarRomanceActive","GLOBAL",2) Global("T1DarPregnant","GLOBAL",0) Global("T1DarFinSol","GLOBAL",0)~ DO ~SetGlobal("T1DarFinSol","GLOBAL",1)~ EXTERN T1DAR25J T1DarFinSol2
+IF ~InParty("T1Dar") !StateCheck("T1Dar",CD_STATE_NOTVALID) Global("T1DarRomanceActive","GLOBAL",2) Global("T1DarPregnant","GLOBAL",1) Global("T1DarFinSol","GLOBAL",0)~ DO ~SetGlobal("T1DarFinSol","GLOBAL",1)~ EXTERN T1DAR25J T1DarFinSol3
 END
 
 CHAIN T1DAR25J T1DarFinSol1
@@ -75,19 +70,19 @@ CHAIN T1DAR25J T1DarFinSol3.3
 COPY_TRANS FINSOL01 27
 
 EXTEND_BOTTOM FINSOL01 29
-  IF ~InParty("T1Dar") Global("T1DarPCGod","GLOBAL",0)~ DO ~SetGlobal("T1DarPCGod","GLOBAL",1)~ EXTERN T1DAR25J T1DarPCGod
+  IF ~InParty("T1Dar") !StateCheck("T1Dar",CD_STATE_NOTVALID) Global("T1DarPCGod","GLOBAL",0)~ DO ~SetGlobal("T1DarPCGod","GLOBAL",1)~ EXTERN T1DAR25J T1DarPCGod
 END
 
 EXTEND_BOTTOM FINSOL01 30
-  IF ~InParty("T1Dar") Global("T1DarPCGod","GLOBAL",0)~ DO ~SetGlobal("T1DarPCGod","GLOBAL",1)~ EXTERN T1DAR25J T1DarPCGod
+  IF ~InParty("T1Dar") !StateCheck("T1Dar",CD_STATE_NOTVALID) Global("T1DarPCGod","GLOBAL",0)~ DO ~SetGlobal("T1DarPCGod","GLOBAL",1)~ EXTERN T1DAR25J T1DarPCGod
 END
 
 EXTEND_BOTTOM FINSOL01 31
-  IF ~InParty("T1Dar") Global("T1DarPCGod","GLOBAL",0)~ DO ~SetGlobal("T1DarPCGod","GLOBAL",1)~ EXTERN T1DAR25J T1DarPCGod
+  IF ~InParty("T1Dar") !StateCheck("T1Dar",CD_STATE_NOTVALID) Global("T1DarPCGod","GLOBAL",0)~ DO ~SetGlobal("T1DarPCGod","GLOBAL",1)~ EXTERN T1DAR25J T1DarPCGod
 END
 
 EXTEND_BOTTOM FINSOL01 32
-  IF ~InParty("T1Dar") Global("T1DarPCNotGod","GLOBAL",0)~ DO ~SetGlobal("T1DarPCNotGod","GLOBAL",1)~ EXTERN T1DAR25J T1DarPCNotGod
+  IF ~InParty("T1Dar") !StateCheck("T1Dar",CD_STATE_NOTVALID) Global("T1DarPCNotGod","GLOBAL",0)~ DO ~SetGlobal("T1DarPCNotGod","GLOBAL",1)~ EXTERN T1DAR25J T1DarPCNotGod
 END
 
 CHAIN T1DAR25J T1DarPCGod
@@ -108,7 +103,7 @@ I_C_T SAREV25A 61 T1DarToBSarev2
   == SAREV25A @24
 END
 
-I_C_T BAZDRA01 5 T1DarToBBaz
+I_C_T2 BAZDRA01 5 T1DarToBBaz
   == T1DAR25J IF ~InParty("T1Dar") !StateCheck("T1Dar",CD_STATE_NOTVALID)~ THEN @25
 END
 
@@ -892,7 +887,7 @@ APPEND T1DAR25J
 IF ~IsGabber(Player1)~ THEN BEGIN T1DarDarianApproach
   SAY @334
   ++ @335 + T1DarToBTalkAsk
-  + ~Global("T1DarRomanceActive","GLOBAL",2) GlobalLT("T1DarToBLovetalk","GLOBAL",8)~ + @336 + T1DarTOBTalkSerious
+  + ~Global("T1DarRomanceActive","GLOBAL",2) GlobalLT("T1DarToBLovetalk","GLOBAL",13)~ + @336 + T1DarTOBTalkSerious
   + ~Global("T1DarRomanceActive","GLOBAL",2) GlobalLT("T1DarToBLovetalk","GLOBAL",8)~ + @337 + T1DarToBTalkFlirt
   ++ @338 + T1DarToBTalkBack
 END
@@ -976,7 +971,7 @@ END
 
 IF ~~ talkaboutus
   SAY @368
-  IF ~~ DO ~RealSetGlobalTimer("T1DarToBLovetalkTimer","GLOBAL",300)~ EXIT
+  IF ~~ DO ~RealSetGlobalTimer("T1DarToBRomanceTimer","GLOBAL",300)~ EXIT
 END
 
 IF ~~ T1DarTOBTalkpersistence
@@ -991,7 +986,7 @@ END
 
 IF ~~ T1DarTOBTalkseparation
   SAY @371
-  IF ~~ DO ~SetGlobal("T1DarRomanceActive","GLOBAL",3) SetGlobal("T1DarRomanceSeparation","GLOBAL",1)~ EXIT
+  IF ~~ DO ~SetGlobal("T1DarRomanceActive","GLOBAL",3) SetGlobal("T1DarRomanceSeparation","GLOBAL",1) SetGlobal("T1DarToBLovetalk","GLOBAL",13)~ EXIT
 END
 
 IF ~~ T1DarTOBTalkFeel

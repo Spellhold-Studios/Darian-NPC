@@ -9,7 +9,7 @@ See("T1Dar")
 !See ([ENEMY])
 !StateCheck("Minsc",CD_STATE_NOTVALID)
 !StateCheck("T1Dar",CD_STATE_NOTVALID)
-Global("T1DarMinscBooTalk","GLOBAL",0)~
+Global("T1DarMinscHopeTalk","GLOBAL",0)~
 THEN BT1DAR25 T1DarMinscHopeTalk
 @0 DO ~SetGlobal("T1DarMinscHopeTalk","GLOBAL",1)~
 == BMINSC25 @1
@@ -168,7 +168,7 @@ See("T1Dar")
 !StateCheck("Anomen",CD_STATE_NOTVALID)
 !StateCheck("T1Dar",CD_STATE_NOTVALID)
 Global("T1DarAnoGodTalk","GLOBAL",0)~
-THEN T1DAR T1DarAnoGodTalk
+THEN BT1DAR25 T1DarAnoGodTalk
 @56 DO ~SetGlobal("T1DarAnoGodTalk","GLOBAL",1)~
 == BANOME25 @57
 == BT1DAR25 @58
@@ -378,7 +378,7 @@ See("T1Dar")
 !StateCheck("Imoen2",CD_STATE_NOTVALID)
 !StateCheck("T1Dar",CD_STATE_NOTVALID)
 Global("T1DarImoJournalTalk","GLOBAL",0)~
-THEN T1DAR T1DarImoJournalTalk
+THEN BT1DAR25 T1DarImoJournalTalk
 @133 DO ~SetGlobal("T1DarImoJournalTalk","GLOBAL",1)~
 == BIMOEN25 @134
 == BT1DAR25 @135
@@ -400,7 +400,7 @@ See("T1Dar")
 Global("T1DarRomanceActive","GLOBAL",2)
 Global("T1DarImoRomTalk","GLOBAL",0)~
 THEN BIMOEN25 T1DarImoRomTalk
-@141
+@141 DO ~SetGlobal("T1DarImoRomTalk","GLOBAL",1)~
 == BT1DAR25 @142
 == BIMOEN25 @143
 == BT1DAR25 @76
@@ -519,7 +519,7 @@ See("T1Dar")
 !See ([ENEMY])
 !StateCheck("Aerie",CD_STATE_NOTVALID)
 !StateCheck("T1Dar",CD_STATE_NOTVALID)
-Global("T1DarAerRom3","GLOBAL",1)
+Global("T1DarAerRom3","GLOBAL",2)
 Global("T1DarAerRom4","GLOBAL",0)~
 THEN BAERIE25 T1DarAerRom4
 @178 DO ~SetGlobal("T1DarAerRom4","GLOBAL",1)~

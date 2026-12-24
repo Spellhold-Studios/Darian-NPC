@@ -97,7 +97,7 @@ IF
 THEN
   RESPONSE #100
     SetGlobal("T1DarBio","GLOBAL",1)
-    TextScreen("T1DAR6")
+    TextScreen("T1DAR7")
 END
 
 // Romance, mortal, not pregnant, separation
@@ -111,7 +111,7 @@ IF
 THEN
   RESPONSE #100
     SetGlobal("T1DarBio","GLOBAL",1)
-    TextScreen("T1DAR7")
+    TextScreen("T1DAR6")
 END
 
 // Romance, mortal, pregnant, patience
@@ -178,12 +178,10 @@ THEN
     TextScreen("T1DAR10")
 END
 
-// no PC romance, no Aerie romance
+// Fallback after all specific endings
 IF
     Global("StartEndBios","AR6200",1)
     InParty("T1Dar")
-    !Global("T1DarAerRom5","GLOBAL",1)
-    Global("T1DarRomanceActive","GLOBAL",2)
     Global("T1DarBio","GLOBAL",0)
 THEN
   RESPONSE #100
